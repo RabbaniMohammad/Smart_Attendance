@@ -1,0 +1,8 @@
+roll_no,name,section_name,dept,course_code,grp
+CSE099,CSE Transfer 99,CS-A,CSE,CS101,A
+CSE099,CSE Transfer 99,CS-A,CSE,MA101,A
+CSE099,CSE Transfer 99,CS-A,CSE,CS102,A
+ECE099,ECE Transfer 99,EC-A,ECE,EC201,A
+ECE099,ECE Transfer 99,EC-A,ECE,PHY101,A
+ME099,ME Transfer 99,ME-A,ME,ME201,A
+ME099,ME Transfer 99,ME-A,ME,CH101,A

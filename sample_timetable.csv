@@ -1,0 +1,11 @@
+course_code,course_name,section_name,dept,day_of_week,start_time,end_time,room,group
+CS101,Intro to CS,CS-A,CSE,Mon,09:00,10:00,B-201,A
+CS101,Intro to CS,CS-A,CSE,Wed,09:00,10:00,B-201,A
+MA101,Calculus I,CS-A,CSE,Tue,10:00,11:00,B-105,A
+CS102,Data Structures,CS-A,CSE,Fri,09:00,10:00,B-203,A
+CS101,Intro to CS,CS-B,CSE,Mon,09:00,10:00,B-202,B
+CS101,Intro to CS,CS-B,CSE,Wed,09:00,10:00,B-202,B
+MA101,Calculus I,CS-B,CSE,Tue,11:00,12:00,B-105,B
+CS102,Data Structures,CS-B,CSE,Fri,10:00,11:00,B-203,B
+EC201,Circuits I,EC-A,ECE,Mon,09:00,10:00,E-301,A
+EC201,Circuits I,EC-A,ECE,Thu,09:00,10:00,E-301,A
